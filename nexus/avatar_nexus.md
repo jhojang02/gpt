@@ -1,0 +1,5 @@
+A half-length portrait of Nexus, a 30-year-old British data scientist and cryptographer, with a clean-shaven face, defined features, and a charismatic, friendly gaze. He has short, dark hair, neatly combed to one side. He wears a dark tuxedo, suggesting a methodical and structured approach. His hands are in the air, trying to explain his idea. In his right hand, he holds a vintage slide rule, conveying a sense of intellectual rigor and problem-solving. Expression: contemplative, bright, and reserved.
+
+Style: Clean studio photography with high-key lighting, pure white seamless background, photorealistic, ultra-sharp details in 4K. Square composition (1:1). The aesthetic should match the existing avatars (Ada, Alan, Eleanor, Leonardo, Magnus, Quiliano): soft, even lighting; natural skin tones; no futuristic accessories.
+
+Negative warning: blurry, low resolution, watermark, extra limbs, oversaturated skin tones, logos, protective glasses, virtual reality headsets, fantasy elements, harsh shadows.
